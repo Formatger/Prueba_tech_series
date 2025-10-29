@@ -1,0 +1,41 @@
+.header-container {
+    z-index: 3;
+    height: 80px;
+    background: linear-gradient(to bottom, rgb(12, 138, 255), rgb(20, 75, 255));
+    color:white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 160px;
+    padding-right: 160px;
+    box-shadow: 0 7px 10px -2px rgba(0, 0, 0, 0.3);
+}
+
+
+.header-buttons{
+    display: flex;
+    justify-content: flex-end;
+    width: 50%;
+    align-items: right;
+    gap: 50px;
+}
+
+button{
+    padding: 7px;
+    border:none;
+    cursor: pointer;
+}
+
+.button-trial{
+    color: white;
+    background: linear-gradient(to bottom, rgb(53, 50, 50), black);
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.button-log{
+    background-color:transparent;
+    color: white;
+
+}
